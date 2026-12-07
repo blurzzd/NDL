@@ -3,3 +3,6 @@
 deno.json
 
 node_modules/
+dist/
+.vite/
+
