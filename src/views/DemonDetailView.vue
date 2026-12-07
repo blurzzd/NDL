@@ -810,6 +810,7 @@ async function copyText(value, label) {
     background: var(--bg-hover);
 }
 
+.records-table th.align-right,
 .align-right {
     text-align: right;
 }
