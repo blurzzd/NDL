@@ -33,6 +33,7 @@ npm run preview  # Previews the production build locally
 
 ## Cloudflare Pages Deployment
 
+- **Project config:** `wrangler.jsonc` (`pages_build_output_dir: "./dist"`)
 - **Build command:** `npm run build`
 - **Build output directory:** `dist`
 - **SPA Routing:** Built-in Cloudflare Pages SPA fallback (no `404.html`, so all client routes resolve to `index.html`).
